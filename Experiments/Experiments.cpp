@@ -3,7 +3,7 @@
 #include <Windows.h>
 using namespace std;
 
-unsigned long factorial(int number)
+__int64 factorial(int number)
 {
 	if (number == 0 || number == 1)
 	{
